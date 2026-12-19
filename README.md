@@ -1,8 +1,14 @@
 ![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=ReetikBasniwal.Reetikbasniwal)
 
-# 👋 Hey there, I'm Reetik!
+# Hi, I’m Reetik Basniwal
 
-I'm a self-taught **Frontend Developer** passionate about building responsive, user-friendly, and optimized web applications. Currently focused on leveling up my skills and landing my next frontend role.
+I’m a frontend developer building React dashboards and data-heavy interfaces. I also build mobile apps with React Native.
+
+## Featured project: Rozmac
+
+[Rozmac](https://rozmac.com/) is a nutrition tracker for Indian meals. I’m building it with React Native, Expo, and Supabase to make meal logging and macro tracking simpler.
+
+[Find me on LinkedIn](https://in.linkedin.com/in/reetik-basniwal-156801121)
 
 ---
 
